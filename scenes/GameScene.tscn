@@ -1,0 +1,65 @@
+[gd_scene load_steps=7 format=3 uid="uid://dmw2kb8spm6to"]
+
+[ext_resource type="Texture2D" uid="uid://gyh5gb7yvvsq" path="res://images/44290632.jpg" id="1_7s5hy"]
+[ext_resource type="Texture2D" uid="uid://ds8uik66mhyr3" path="res://images/ChatGPT Image Aug 27, 2025, 07_42_25 PM.png" id="2_xs4ih"]
+[ext_resource type="Script" uid="uid://uqusr8wvokw4" path="res://scenes/Board.gd" id="3_6ytau"]
+[ext_resource type="Script" uid="uid://b6a4okndjdxt6" path="res://scenes/Position.gd" id="4_vijgj"]
+[ext_resource type="AudioStream" uid="uid://dymkt0y00rlcn" path="res://audio/“Oh-oh, heave away boys, heave away—oh!” (2).mp3" id="5_7s5hy"]
+[ext_resource type="Texture2D" uid="uid://cf6v2rvlken8h" path="res://images/barco.png" id="6_xs4ih"]
+
+[node name="GameScene" type="Node2D"]
+position = Vector2(-2, 1)
+
+[node name="44290632" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(958.625, 598.437)
+scale = Vector2(1.9248, 1.83799)
+texture = ExtResource("1_7s5hy")
+flip_h = true
+
+[node name="ChatGptImageAug27,2025,074225Pm" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(971, 533.5)
+scale = Vector2(0.736328, 0.694662)
+texture = ExtResource("2_xs4ih")
+
+[node name="Board" type="Node2D" parent="."]
+script = ExtResource("3_6ytau")
+
+[node name="TorreVigia" type="Node2D" parent="Board"]
+script = ExtResource("4_vijgj")
+
+[node name="Timon" type="Node2D" parent="Board"]
+script = ExtResource("4_vijgj")
+
+[node name="CubiertaCentral" type="Node2D" parent="Board"]
+script = ExtResource("4_vijgj")
+
+[node name="CanonBabor" type="Node2D" parent="Board/CubiertaCentral"]
+script = ExtResource("4_vijgj")
+
+[node name="CanonEstribor" type="Node2D" parent="Board/CubiertaCentral"]
+script = ExtResource("4_vijgj")
+
+[node name="Pirates" type="AudioStreamPlayer2D" parent="Board"]
+position = Vector2(344, 550)
+stream = ExtResource("5_7s5hy")
+autoplay = true
+parameters/looping = true
+
+[node name="Barco" type="Sprite2D" parent="Board"]
+position = Vector2(966.25, 536.5)
+scale = Vector2(0.517125, 0.431855)
+texture = ExtResource("6_xs4ih")
+
+[node name="Characters" type="Node2D" parent="."]
+
+[node name="Character1" type="Node2D" parent="Characters"]
+
+[node name="Character2" type="Node2D" parent="Characters"]
+
+[node name="Character3" type="Node2D" parent="Characters"]
+
+[node name="Character4" type="Node2D" parent="Characters"]
+
+[node name="Character5" type="Node2D" parent="Characters"]

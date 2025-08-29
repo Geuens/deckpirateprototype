@@ -1,0 +1,45 @@
+[gd_scene load_steps=3 format=3 uid="uid://c6583y0e5ic0k"]
+
+[ext_resource type="Script" uid="uid://dsboagfimpceu" path="res://scenes/Characters.gd" id="1_y7uuc"]
+[ext_resource type="Script" uid="uid://cxsb27ga7xb83" path="res://scenes/CharacterCard.gd" id="2_navui"]
+
+[node name="Characters" type="Control"]
+layout_mode = 3
+script = ExtResource("1_y7uuc")
+
+[node name="CharacterCard" type="Control" parent="."]
+anchors_preset = 0
+script = ExtResource("2_navui")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CharacterCard"]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HPLabel" type="Label" parent="CharacterCard/VBoxContainer"]
+layout_mode = 2
+text = "
+"
+
+[node name="ATKLabel" type="Label" parent="CharacterCard/VBoxContainer"]
+layout_mode = 2
+text = "
+"
+
+[node name="DEFLabel" type="Label" parent="CharacterCard/VBoxContainer"]
+layout_mode = 2
+
+[node name="MOVLabel" type="Label" parent="CharacterCard/VBoxContainer"]
+layout_mode = 2
+
+[node name="ASPDLabel" type="Label" parent="CharacterCard/VBoxContainer"]
+layout_mode = 2
+
+[node name="RNGLabel" type="Label" parent="CharacterCard/VBoxContainer"]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="CharacterCard/VBoxContainer"]
+layout_mode = 2
+
+[node name="Sprite" type="TextureRect" parent="CharacterCard"]
+layout_mode = 2
+offset_right = 40.0

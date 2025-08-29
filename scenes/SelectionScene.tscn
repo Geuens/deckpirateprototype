@@ -1,0 +1,82 @@
+[gd_scene load_steps=5 format=3 uid="uid://01itc6mfj5cq"]
+
+[ext_resource type="Script" uid="uid://boqgsvgyae0yd" path="res://scenes/SelectionScene.gd" id="1_txx3q"]
+[ext_resource type="AudioStream" uid="uid://dymkt0y00rlcn" path="res://audio/“Oh-oh, heave away boys, heave away—oh!” (2).mp3" id="2_uqh8l"]
+[ext_resource type="Texture2D" uid="uid://cf6v2rvlken8h" path="res://images/barco.png" id="2_vgogr"]
+[ext_resource type="Script" uid="uid://1avx1owyca02" path="res://scenes/CharacterPopup.gd" id="4_uqh8l"]
+
+[node name="SelectionScene" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_txx3q")
+
+[node name="“oh-oh,HeaveAwayBoys,HeaveAway—oh!”(2)" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_uqh8l")
+autoplay = true
+parameters/looping = true
+
+[node name="Barco" type="Sprite2D" parent="."]
+position = Vector2(956, 534)
+scale = Vector2(0.515103, 0.430645)
+texture = ExtResource("2_vgogr")
+
+[node name="ContinueButton" type="Button" parent="."]
+offset_left = 1671.0
+offset_top = 962.0
+offset_right = 1872.0
+offset_bottom = 1028.0
+text = "Continue"
+
+[node name="VBoxContainer" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 124.0
+offset_bottom = 171.0
+
+[node name="TimonButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+offset_left = 356.0
+offset_top = 413.0
+offset_right = 656.0
+offset_bottom = 537.0
+text = "add character"
+
+[node name="TorreVigiaButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+offset_left = 839.0
+offset_top = 120.0
+offset_right = 1113.0
+offset_bottom = 221.0
+text = "add characters"
+
+[node name="CubiertaCentralButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+offset_left = 876.0
+offset_top = 522.0
+offset_right = 1178.0
+offset_bottom = 623.0
+text = "add character"
+
+[node name="CanonEstriborButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+offset_left = 1195.0
+offset_top = 355.0
+offset_right = 1484.0
+offset_bottom = 452.0
+text = "add character"
+
+[node name="CanonBaborButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+offset_left = 1039.0
+offset_top = 700.0
+offset_right = 1346.0
+offset_bottom = 785.0
+text = "add character"
+
+[node name="CharacterPopup" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 1912.0
+offset_bottom = 1064.0
+script = ExtResource("4_uqh8l")
+
+[node name="CharacterList" type="VBoxContainer" parent="CharacterPopup"]
+layout_mode = 0

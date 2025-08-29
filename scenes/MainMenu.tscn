@@ -1,0 +1,84 @@
+[gd_scene load_steps=9 format=3 uid="uid://cahyvkdg0law3"]
+
+[ext_resource type="Script" uid="uid://dyvsoceuf0082" path="res://scenes/MainMenu.gd" id="1_ow34m"]
+[ext_resource type="Texture2D" uid="uid://cbrimphviukey" path="res://images/ChatGPT Image Aug 29, 2025, 01_55_16 PM.png" id="2_826wr"]
+[ext_resource type="Texture2D" uid="uid://cfctns436ti4" path="res://images/Leonardo_Phoenix_10_A_Siren_hunter_strikes_a_dying_Siren_in_th_1.jpg" id="2_l72w3"]
+[ext_resource type="Texture2D" uid="uid://c8w5kdou5wo4a" path="res://images/ChatGPT_Image_Aug_27__2025__03_41_55_PM-removebg-preview.png" id="3_826wr"]
+[ext_resource type="Texture2D" uid="uid://builg62fmvhsm" path="res://images/Leonardo_Phoenix_10_Illustratrion_of_a_japanese_folkloric_sire_0.jpg" id="3_l72w3"]
+[ext_resource type="AudioStream" uid="uid://bbbl7ervm1y7d" path="res://audio/pirates.ogg" id="4_ucygd"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_eiy7p"]
+
+[sub_resource type="FontFile" id="FontFile_h7a2f"]
+cache/0/40/0/ascent = 0.0
+cache/0/40/0/descent = 0.0
+cache/0/40/0/underline_position = 0.0
+cache/0/40/0/underline_thickness = 0.0
+cache/0/40/0/scale = 1.0
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/70/0/ascent = 0.0
+cache/0/70/0/descent = 0.0
+cache/0/70/0/underline_position = 0.0
+cache/0/70/0/underline_thickness = 0.0
+cache/0/70/0/scale = 1.0
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchor_right = 0.56
+anchor_bottom = 0.476
+offset_right = -645.12
+offset_bottom = -308.448
+script = ExtResource("1_ow34m")
+
+[node name="ChatGptImageAug29,2025,015516Pm" type="Sprite2D" parent="."]
+position = Vector2(957, 492.5)
+scale = Vector2(1.86719, 1.70898)
+texture = ExtResource("2_826wr")
+
+[node name="BackgroundImage" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(961, 622)
+scale = Vector2(1.4239, 1.34673)
+texture = ExtResource("2_l72w3")
+
+[node name="LeonardoPhoenix10IllustratrionOfAJapaneseFolkloricSire0" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(963, 622)
+scale = Vector2(2.1529, 1.95647)
+texture = ExtResource("3_l72w3")
+
+[node name="PlayButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1005.0
+offset_top = 421.0
+offset_right = 1563.0
+offset_bottom = 646.0
+theme_override_font_sizes/font_size = 70
+theme_override_icons/icon = SubResource("ViewportTexture_eiy7p")
+text = "PLAY"
+
+[node name="DecksButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 407.0
+offset_top = 423.0
+offset_right = 966.0
+offset_bottom = 641.0
+theme_override_colors/font_disabled_color = Color(0.621741, 0.506734, 0.456205, 1)
+theme_override_fonts/font = SubResource("FontFile_h7a2f")
+theme_override_font_sizes/font_size = 70
+text = "DECKS"
+
+[node name="ChatGptImageAug272025034155Pm-removebg-preview" type="Sprite2D" parent="."]
+position = Vector2(1670, 898)
+scale = Vector2(1.01961, 1.02941)
+texture = ExtResource("3_826wr")
+
+[node name="Pirates" type="AudioStreamPlayer2D" parent="."]
+position = Vector2(620, 790)
+stream = ExtResource("4_ucygd")
+autoplay = true
+parameters/looping = true

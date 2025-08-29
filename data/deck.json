@@ -1,0 +1,144 @@
+{
+  "characters": [
+	{
+	  "id": 1,
+	  "name": "Rurik One-Eye",
+	  "sprite": "res://imagenes/characters/guy.png",
+	  "type": 3,
+	  "stats": {
+		"HP": 734,
+		"ATK": 141,
+		"DEF": 27,
+		"MOV": 4,
+		"ASPD": 1.5,
+		"RNG": 42
+	  }
+	},
+	{
+	  "id": 2,
+	  "name": "Marlo Redtooth",
+	  "sprite": "res://imagenes/characters/guy.png",
+	  "type": 1,
+	  "stats": {
+		"HP": 950,
+		"ATK": 78,
+		"DEF": 40,
+		"MOV": 2,
+		"ASPD": 1.0,
+		"RNG": 55
+	  }
+	},
+	{
+	  "id": 3,
+	  "name": "Ezra Quickhand",
+	  "sprite": "res://imagenes/characters/guy.png",
+	  "type": 4,
+	  "stats": {
+		"HP": 501,
+		"ATK": 132,
+		"DEF": 13,
+		"MOV": 5,
+		"ASPD": 1.8,
+		"RNG": 65
+	  }
+	},
+	{
+	  "id": 4,
+	  "name": "Jorah Blackfin",
+	  "sprite": "res://imagenes/characters/guy.png",
+	  "type": 2,
+	  "stats": {
+		"HP": 812,
+		"ATK": 120,
+		"DEF": 22,
+		"MOV": 3,
+		"ASPD": 0.9,
+		"RNG": 37
+	  }
+	},
+	{
+	  "id": 5,
+	  "name": "Silas Ironjaw",
+	  "sprite": "res://imagenes/characters/guy.png",
+	  "type": 1,
+	  "stats": {
+		"HP": 1000,
+		"ATK": 96,
+		"DEF": 45,
+		"MOV": 2,
+		"ASPD": 0.7,
+		"RNG": 30
+	  }
+	},
+	{
+	  "id": 6,
+	  "name": "Kael Driftwood",
+	  "sprite": "res://imagenes/characters/guy.png",
+	  "type": 3,
+	  "stats": {
+		"HP": 688,
+		"ATK": 88,
+		"DEF": 29,
+		"MOV": 4,
+		"ASPD": 1.2,
+		"RNG": 50
+	  }
+	},
+	{
+	  "id": 7,
+	  "name": "Tomas Saltwind",
+	  "sprite": "res://imagenes/characters/guy.png",
+	  "type": 2,
+	  "stats": {
+		"HP": 542,
+		"ATK": 110,
+		"DEF": 20,
+		"MOV": 5,
+		"ASPD": 1.9,
+		"RNG": 70
+	  }
+	},
+	{
+	  "id": 8,
+	  "name": "Ivar Stormborn",
+	  "sprite": "res://imagenes/characters/guy.png",
+	  "type": 4,
+	  "stats": {
+		"HP": 921,
+		"ATK": 73,
+		"DEF": 35,
+		"MOV": 3,
+		"ASPD": 1.0,
+		"RNG": 46
+	  }
+	},
+	{
+	  "id": 9,
+	  "name": "Garrick Thorn",
+	  "sprite": "res://imagenes/characters/guy.png",
+	  "type": 1,
+	  "stats": {
+		"HP": 870,
+		"ATK": 100,
+		"DEF": 32,
+		"MOV": 2,
+		"ASPD": 1.1,
+		"RNG": 60
+	  }
+	},
+	{
+	  "id": 10,
+	  "name": "Dorian Seablade",
+	  "sprite": "res://imagenes/characters/guy.png",
+	  "type": 2,
+	  "stats": {
+		"HP": 610,
+		"ATK": 150,
+		"DEF": 18,
+		"MOV": 4,
+		"ASPD": 1.7,
+		"RNG": 80
+	  }
+	}
+  ]
+}
